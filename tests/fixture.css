@@ -1,0 +1,195 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font:
+    14px/1.5 'Segoe UI',
+    'Microsoft YaHei UI',
+    sans-serif;
+}
+button,
+input,
+textarea {
+  font: inherit;
+  outline: none;
+  border: none;
+  resize: none;
+  background: none;
+}
+[hidden] {
+  display: none !important;
+}
+ul {
+  list-style: none;
+}
+.flex,
+.chatbox,
+.user,
+.content-top,
+.content-bottom,
+.header,
+.message-item,
+.sendbox_cont {
+  display: flex;
+}
+.flex-1 {
+  flex: 1;
+  min-width: 0;
+}
+.flex_column {
+  flex-direction: column;
+}
+.align-items_c {
+  align-items: center;
+}
+.justify-c_space-b {
+  justify-content: space-between;
+}
+.one-line {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.hidden {
+  display: none;
+}
+.chatbox,
+.msglist,
+.relative,
+.avator-box,
+.atwho-wrap {
+  position: relative;
+}
+.chatlist,
+.absolute,
+.message-wrapper,
+.text,
+.message,
+.right-container {
+  position: absolute;
+}
+.chatlist {
+  inset: 124px 0 0;
+}
+.happy-scroll,
+.textbox,
+.msglist {
+  height: 100%;
+}
+.happy-scroll-container {
+  overflow: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #c6d0e1 transparent;
+}
+.right-container {
+  inset-block: 0;
+}
+.message {
+  inset: 0 0 155px;
+  overflow: hidden;
+}
+.message-wrapper {
+  inset: 50px 0 0;
+}
+.header {
+  height: 50px;
+  line-height: 50px;
+  justify-content: space-between;
+}
+.message-item .avator-box {
+  flex: none;
+  width: 30px;
+  height: 30px;
+}
+.message-item .name {
+  font-size: 12px;
+}
+.cardcontain,
+.message-container,
+.message-box {
+  min-width: 0;
+}
+.tc {
+  text-align: center;
+}
+.text {
+  inset: auto 0 0;
+  height: 155px;
+  border-top: 1px solid;
+}
+.sendbox_bar {
+  display: flex;
+  gap: 16px;
+  padding: 0 16px;
+  color: #6b778d;
+  height: 22px;
+}
+.sendbox_bar svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.atwho-wrap {
+  width: 100%;
+}
+textarea {
+  width: 100%;
+  height: 80px;
+  padding: 8px 18px;
+  display: block;
+}
+.sendbox_prompt {
+  text-align: right;
+  line-height: 37px;
+  padding-inline: 21px;
+}
+.icon-search {
+  font: 18px/1 'Segoe UI';
+  width: 20px;
+  display: flex;
+  justify-content: center;
+}
+.user .right,
+.set {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #74809a;
+}
+.icon-more,
+.set i {
+  font: 17px/1 'Segoe UI';
+}
+.scroller {
+  scrollbar-color: #ccd5e3 transparent;
+  scrollbar-width: thin;
+}
+.num {
+  padding: 0 6px;
+  border-radius: 16px;
+  color: white;
+}
+.puretext {
+  white-space: pre-wrap;
+}
+
+.message-item.me {
+  flex-direction: row-reverse;
+}
+.card1 {
+  padding: 10px 16px;
+}
+#btn_send_image,
+#btn_send_file,
+.bq {
+  display: block;
+  width: 18px;
+  height: 18px;
+  background: #dce1ef;
+}

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>工作日程</title>
+  <link rel="stylesheet" href="planner.css">
+</head>
+<body>
+  <main>
+    <section aria-label="工作日历">
+      <header><h2>工作日历</h2><button id="today">今天</button></header>
+      <div class="month">
+        <strong id="date" aria-live="polite"></strong>
+        <button id="prev" aria-label="上个月" title="上个月"><svg viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg></button>
+        <button id="next" aria-label="下个月" title="下个月"><svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button>
+      </div>
+      <div id="week"><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span><span>日</span></div>
+      <div id="days"></div>
+    </section>
+    <section aria-label="本机待办">
+      <header><h2 id="heading"></h2><output id="count"></output></header>
+      <form id="add">
+        <input id="task" type="text" maxlength="180" required autocomplete="off" placeholder="添加待办事项" aria-label="新待办事项">
+        <button type="submit" aria-label="添加" title="添加待办"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg></button>
+      </form>
+      <div id="error" role="alert"></div>
+      <ul id="list"></ul>
+      <p id="blank">当天暂无待办</p>
+    </section>
+  </main>
+  <footer><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></svg>待办仅保存在本机浏览器</footer>
+  <script src="planner.js"></script>
+</body>
+</html>

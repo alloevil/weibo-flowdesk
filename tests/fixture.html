@@ -1,0 +1,702 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>微博聊天网页版</title>
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="stylesheet" href="/fixture.css" />
+  </head>
+  <body>
+    <div id="app">
+      <div class="chat">
+        <div class="chatbox flex relative">
+          <div class="msglist left">
+            <div>
+              <div class="user flex justify-c_space-b align-items_c">
+                <div class="left flex align-items_c">
+                  <div class="avator-box hvhd">
+                    <div
+                      style="width: 100%; height: 100%; border-radius: 50%; background: #f0946b"
+                    ></div>
+                  </div>
+                  <span class="name one-line hvhd">演示用户</span>
+                </div>
+                <div class="right flex">
+                  <i class="icon W_ficon icon-msg"
+                    ><svg
+                      height="17"
+                      width="17"
+                      viewBox="0 0 24 24"
+                      stroke="#7a8291"
+                      fill="none"
+                      stroke-width="2"
+                    >
+                      <circle cx="8" cy="8" r="4" />
+                      <path d="M1 20c0-9 14-9 14 0M19 7v8m-4-4h8" /></svg></i
+                  ><i class="icon W_ficon icon-more">…</i>
+                </div>
+              </div>
+            </div>
+            <div class="search">
+              <div class="search-wrapper flex align-items_c">
+                <i class="icon W_ficon icon-search">⌕</i
+                ><input type="text" placeholder="查找联系人或群" class="searchInput flex-1" />
+              </div>
+            </div>
+            <div class="chatlist absolute" style="top: 124px">
+              <div class="happy-scroll">
+                <div class="happy-scroll-container" style="height: 100%">
+                  <div class="happy-scroll-content">
+                    <div class="chatlist-box">
+                      <ul class="contactslist hvhd">
+                        <li data-datas="0" class="sessionlist relative flex align-items_c active">
+                          <div class="list-left">
+                            <div class="avator-box hvhd">
+                              <div
+                                style="
+                                  width: 100%;
+                                  height: 100%;
+                                  border-radius: 50%;
+                                  background: #f0946b;
+                                "
+                              ></div>
+                            </div>
+                          </div>
+                          <div class="list-right relative flex-1">
+                            <div class="content-top flex justify-c_space-b">
+                              <div class="name fff nowrap font14">
+                                <div class="one-line username">需求评审与版本计划</div>
+                              </div>
+                              <span class="time font10">16:35</span>
+                            </div>
+                            <div class="content-bottom flex justify-c_space-b">
+                              <p class="lastmsg nowrap font14 one-line">我来更新任务的负责人。</p>
+                            </div>
+                          </div>
+                        </li>
+                        <li data-datas="1" class="sessionlist relative flex align-items_c">
+                          <div class="list-left">
+                            <div class="avator-box hvhd">
+                              <div
+                                style="
+                                  width: 100%;
+                                  height: 100%;
+                                  border-radius: 50%;
+                                  background: #f0946b;
+                                "
+                              ></div>
+                            </div>
+                          </div>
+                          <div class="list-right relative flex-1">
+                            <div class="content-top flex justify-c_space-b">
+                              <div class="name fff nowrap font14">
+                                <div class="one-line username">交互设计</div>
+                              </div>
+                              <span class="time font10">15:58</span>
+                            </div>
+                            <div class="content-bottom flex justify-c_space-b">
+                              <p class="lastmsg nowrap font14 one-line">第一版已同步</p>
+                            </div>
+                          </div>
+                        </li>
+                        <li data-datas="2" class="sessionlist relative flex align-items_c">
+                          <div class="list-left">
+                            <div class="avator-box hvhd">
+                              <div
+                                style="
+                                  width: 100%;
+                                  height: 100%;
+                                  border-radius: 50%;
+                                  background: #f0946b;
+                                "
+                              ></div>
+                            </div>
+                          </div>
+                          <div class="list-right relative flex-1">
+                            <div class="content-top flex justify-c_space-b">
+                              <div class="name fff nowrap font14">
+                                <div class="one-line username">研发周会</div>
+                              </div>
+                              <span class="time font10">15:10</span>
+                            </div>
+                            <div class="content-bottom flex justify-c_space-b">
+                              <p class="lastmsg nowrap font14 one-line">明天十点见</p>
+                              <span class="num fff font12">2</span>
+                            </div>
+                          </div>
+                        </li>
+                        <li data-datas="3" class="sessionlist relative flex align-items_c">
+                          <div class="list-left">
+                            <div class="avator-box hvhd">
+                              <div
+                                style="
+                                  width: 100%;
+                                  height: 100%;
+                                  border-radius: 50%;
+                                  background: #f0946b;
+                                "
+                              ></div>
+                            </div>
+                          </div>
+                          <div class="list-right relative flex-1">
+                            <div class="content-top flex justify-c_space-b">
+                              <div class="name fff nowrap font14">
+                                <div class="one-line username">陈维</div>
+                              </div>
+                              <span class="time font10">14:25</span>
+                            </div>
+                            <div class="content-bottom flex justify-c_space-b">
+                              <p class="lastmsg nowrap font14 one-line">收到，今天可以完成。</p>
+                            </div>
+                          </div>
+                        </li>
+                        <li data-datas="4" class="sessionlist relative flex align-items_c">
+                          <div class="list-left">
+                            <div class="avator-box hvhd">
+                              <div
+                                style="
+                                  width: 100%;
+                                  height: 100%;
+                                  border-radius: 50%;
+                                  background: #f0946b;
+                                "
+                              ></div>
+                            </div>
+                          </div>
+                          <div class="list-right relative flex-1">
+                            <div class="content-top flex justify-c_space-b">
+                              <div class="name fff nowrap font14">
+                                <div class="one-line username">平台架构讨论</div>
+                              </div>
+                              <span class="time font10">13:18</span>
+                            </div>
+                            <div class="content-bottom flex justify-c_space-b">
+                              <p class="lastmsg nowrap font14 one-line">排期已经更新。</p>
+                            </div>
+                          </div>
+                        </li>
+                        <li data-datas="5" class="sessionlist relative flex align-items_c">
+                          <div class="list-left">
+                            <div class="avator-box hvhd">
+                              <div
+                                style="
+                                  width: 100%;
+                                  height: 100%;
+                                  border-radius: 50%;
+                                  background: #f0946b;
+                                "
+                              ></div>
+                            </div>
+                          </div>
+                          <div class="list-right relative flex-1">
+                            <div class="content-top flex justify-c_space-b">
+                              <div class="name fff nowrap font14">
+                                <div class="one-line username">用户调研</div>
+                              </div>
+                              <span class="time font10">12:06</span>
+                            </div>
+                            <div class="content-bottom flex justify-c_space-b">
+                              <p class="lastmsg nowrap font14 one-line">下周二可以做回访</p>
+                            </div>
+                          </div>
+                        </li>
+                        <li data-datas="6" class="sessionlist relative flex align-items_c">
+                          <div class="list-left">
+                            <div class="avator-box hvhd">
+                              <div
+                                style="
+                                  width: 100%;
+                                  height: 100%;
+                                  border-radius: 50%;
+                                  background: #f0946b;
+                                "
+                              ></div>
+                            </div>
+                          </div>
+                          <div class="list-right relative flex-1">
+                            <div class="content-top flex justify-c_space-b">
+                              <div class="name fff nowrap font14">
+                                <div class="one-line username">周遥</div>
+                              </div>
+                              <span class="time font10">昨天</span>
+                            </div>
+                            <div class="content-bottom flex justify-c_space-b">
+                              <p class="lastmsg nowrap font14 one-line">先覆盖主流程。</p>
+                            </div>
+                          </div>
+                        </li>
+                        <li data-datas="7" class="sessionlist relative flex align-items_c">
+                          <div class="list-left">
+                            <div class="avator-box hvhd">
+                              <div
+                                style="
+                                  width: 100%;
+                                  height: 100%;
+                                  border-radius: 50%;
+                                  background: #f0946b;
+                                "
+                              ></div>
+                            </div>
+                          </div>
+                          <div class="list-right relative flex-1">
+                            <div class="content-top flex justify-c_space-b">
+                              <div class="name fff nowrap font14">
+                                <div class="one-line username">发布清单</div>
+                              </div>
+                              <span class="time font10">昨天</span>
+                            </div>
+                            <div class="content-bottom flex justify-c_space-b">
+                              <p class="lastmsg nowrap font14 one-line">验证通过了。</p>
+                            </div>
+                          </div>
+                        </li>
+                        <li data-datas="8" class="sessionlist relative flex align-items_c">
+                          <div class="list-left">
+                            <div class="avator-box hvhd">
+                              <div
+                                style="
+                                  width: 100%;
+                                  height: 100%;
+                                  border-radius: 50%;
+                                  background: #f0946b;
+                                "
+                              ></div>
+                            </div>
+                          </div>
+                          <div class="list-right relative flex-1">
+                            <div class="content-top flex justify-c_space-b">
+                              <div class="name fff nowrap font14">
+                                <div class="one-line username">协作文档</div>
+                              </div>
+                              <span class="time font10">周五</span>
+                            </div>
+                            <div class="content-bottom flex justify-c_space-b">
+                              <p class="lastmsg nowrap font14 one-line">收到</p>
+                            </div>
+                          </div>
+                        </li>
+                        <li data-datas="9" class="sessionlist relative flex align-items_c">
+                          <div class="list-left">
+                            <div class="avator-box hvhd">
+                              <div
+                                style="
+                                  width: 100%;
+                                  height: 100%;
+                                  border-radius: 50%;
+                                  background: #f0946b;
+                                "
+                              ></div>
+                            </div>
+                          </div>
+                          <div class="list-right relative flex-1">
+                            <div class="content-top flex justify-c_space-b">
+                              <div class="name fff nowrap font14">
+                                <div class="one-line username">季度规划</div>
+                              </div>
+                              <span class="time font10">周四</span>
+                            </div>
+                            <div class="content-bottom flex justify-c_space-b">
+                              <p class="lastmsg nowrap font14 one-line">麻烦补充本季度数据。</p>
+                            </div>
+                          </div>
+                        </li>
+                        <li data-datas="10" class="sessionlist relative flex align-items_c">
+                          <div class="list-left">
+                            <div class="avator-box hvhd">
+                              <div
+                                style="
+                                  width: 100%;
+                                  height: 100%;
+                                  border-radius: 50%;
+                                  background: #f0946b;
+                                "
+                              ></div>
+                            </div>
+                          </div>
+                          <div class="list-right relative flex-1">
+                            <div class="content-top flex justify-c_space-b">
+                              <div class="name fff nowrap font14">
+                                <div class="one-line username">陈梓涵</div>
+                              </div>
+                              <span class="time font10">周三</span>
+                            </div>
+                            <div class="content-bottom flex justify-c_space-b">
+                              <p class="lastmsg nowrap font14 one-line">待会儿见</p>
+                            </div>
+                          </div>
+                        </li>
+                        <li data-datas="11" class="sessionlist relative flex align-items_c">
+                          <div class="list-left">
+                            <div class="avator-box hvhd">
+                              <div
+                                style="
+                                  width: 100%;
+                                  height: 100%;
+                                  border-radius: 50%;
+                                  background: #f0946b;
+                                "
+                              ></div>
+                            </div>
+                          </div>
+                          <div class="list-right relative flex-1">
+                            <div class="content-top flex justify-c_space-b">
+                              <div class="name fff nowrap font14">
+                                <div class="one-line username">设计资源库</div>
+                              </div>
+                              <span class="time font10">周二</span>
+                            </div>
+                            <div class="content-bottom flex justify-c_space-b">
+                              <p class="lastmsg nowrap font14 one-line">一共三个文件。</p>
+                            </div>
+                          </div>
+                        </li>
+                        <li data-datas="12" class="sessionlist relative flex align-items_c">
+                          <div class="list-left">
+                            <div class="avator-box hvhd">
+                              <div
+                                style="
+                                  width: 100%;
+                                  height: 100%;
+                                  border-radius: 50%;
+                                  background: #f0946b;
+                                "
+                              ></div>
+                            </div>
+                          </div>
+                          <div class="list-right relative flex-1">
+                            <div class="content-top flex justify-c_space-b">
+                              <div class="name fff nowrap font14">
+                                <div class="one-line username">会议安排</div>
+                              </div>
+                              <span class="time font10">周一</span>
+                            </div>
+                            <div class="content-bottom flex justify-c_space-b">
+                              <p class="lastmsg nowrap font14 one-line">好的</p>
+                            </div>
+                          </div>
+                        </li>
+                        <li data-datas="13" class="sessionlist relative flex align-items_c">
+                          <div class="list-left">
+                            <div class="avator-box hvhd">
+                              <div
+                                style="
+                                  width: 100%;
+                                  height: 100%;
+                                  border-radius: 50%;
+                                  background: #f0946b;
+                                "
+                              ></div>
+                            </div>
+                          </div>
+                          <div class="list-right relative flex-1">
+                            <div class="content-top flex justify-c_space-b">
+                              <div class="name fff nowrap font14">
+                                <div class="one-line username">工作台体验优化与新手引导方案讨论</div>
+                              </div>
+                              <span class="time font10">上周</span>
+                            </div>
+                            <div class="content-bottom flex justify-c_space-b">
+                              <p class="lastmsg nowrap font14 one-line">麻烦确认一下。</p>
+                            </div>
+                          </div>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="right right-container" id="drag-area">
+            <div class="textbox">
+              <div class="message">
+                <header class="header header-bottom">
+                  <div class="friendname one-line hvhd">
+                    <div class="flex align-item_c justify-c_c">
+                      <span class="group-name">需求评审与版本计划（5）</span>
+                    </div>
+                  </div>
+                  <div class="set"><i class="icon W_ficon">…</i></div>
+                </header>
+                <div class="message-wrapper flex-1 relative">
+                  <div class="scrollbg"></div>
+                  <div style="overflow: auto; height: 100%" class="scroller">
+                    <ul class="chat-content">
+                      <li>
+                        <div>
+                          <p class="time tc font12">15:08</p>
+                          <div class="message-item flex relative other">
+                            <div class="avator-box hvhd">
+                              <div
+                                style="
+                                  width: 100%;
+                                  height: 100%;
+                                  border-radius: 50%;
+                                  background: #f0946b;
+                                "
+                              ></div>
+                            </div>
+                            <div class="flex flex_column message-box">
+                              <span class="name font12">林清</span>
+                              <div class="cardcontain left" style="text-align: left">
+                                <div class="message-container left">
+                                  <div class="bubble_arrow absolute left"></div>
+                                  <div class="bubble_cont basi left">
+                                    <div style="display: none"></div>
+                                    <div class="card1">
+                                      <p class="puretext wordbreak">
+                                        今天的评审先过两个问题，导航调整和导出权限。
+                                      </p>
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </li>
+                      <li>
+                        <div>
+                          <div class="message-item flex relative other">
+                            <div class="avator-box hvhd">
+                              <div
+                                style="
+                                  width: 100%;
+                                  height: 100%;
+                                  border-radius: 50%;
+                                  background: #f0946b;
+                                "
+                              ></div>
+                            </div>
+                            <div class="flex flex_column message-box">
+                              <span class="name font12">周遥</span>
+                              <div class="cardcontain left" style="text-align: left">
+                                <div class="message-container left">
+                                  <div class="bubble_arrow absolute left"></div>
+                                  <div class="bubble_cont basi left">
+                                    <div style="display: none"></div>
+                                    <div class="card1">
+                                      <p class="puretext wordbreak">
+                                        导航改动已经同步到交互稿，窄屏下可以收起列表。
+                                      </p>
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </li>
+                      <li>
+                        <div>
+                          <div class="message-item flex relative me">
+                            <div class="avator-box hvhd">
+                              <div
+                                style="
+                                  width: 100%;
+                                  height: 100%;
+                                  border-radius: 50%;
+                                  background: #f0946b;
+                                "
+                              ></div>
+                            </div>
+                            <div class="flex flex_column message-box">
+                              <span class="name font12">我</span>
+                              <div class="cardcontain right" style="text-align: right">
+                                <div class="message-container right">
+                                  <div class="bubble_arrow absolute right"></div>
+                                  <div class="bubble_cont basi right">
+                                    <div style="display: none"></div>
+                                    <div class="card1">
+                                      <p class="puretext wordbreak">
+                                        导出这块，我建议沿用项目的现有权限，成员不需要重新申请。
+                                      </p>
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </li>
+                      <li>
+                        <div>
+                          <div class="message-item flex relative other">
+                            <div class="avator-box hvhd">
+                              <div
+                                style="
+                                  width: 100%;
+                                  height: 100%;
+                                  border-radius: 50%;
+                                  background: #f0946b;
+                                "
+                              ></div>
+                            </div>
+                            <div class="flex flex_column message-box">
+                              <span class="name font12">林清</span>
+                              <div class="cardcontain left" style="text-align: left">
+                                <div class="message-container left">
+                                  <div class="bubble_arrow absolute left"></div>
+                                  <div class="bubble_cont basi left">
+                                    <div style="display: none"></div>
+                                    <div class="card1">
+                                      <p class="puretext wordbreak">
+                                        好。我会把这个规则补到验收清单里。
+                                      </p>
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </li>
+                      <li>
+                        <div>
+                          <p class="time tc font12">16:21</p>
+                          <div class="message-item flex relative other">
+                            <div class="avator-box hvhd">
+                              <div
+                                style="
+                                  width: 100%;
+                                  height: 100%;
+                                  border-radius: 50%;
+                                  background: #f0946b;
+                                "
+                              ></div>
+                            </div>
+                            <div class="flex flex_column message-box">
+                              <span class="name font12">陈维</span>
+                              <div class="cardcontain left" style="text-align: left">
+                                <div class="message-container left">
+                                  <div class="bubble_arrow absolute left"></div>
+                                  <div class="bubble_cont basi left">
+                                    <div style="display: none"></div>
+                                    <div class="card1">
+                                      <p class="puretext wordbreak">
+                                        测试环境准备好了，下午可以开始验证。
+                                      </p>
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </li>
+                      <li>
+                        <div>
+                          <div class="message-item flex relative me">
+                            <div class="avator-box hvhd">
+                              <div
+                                style="
+                                  width: 100%;
+                                  height: 100%;
+                                  border-radius: 50%;
+                                  background: #f0946b;
+                                "
+                              ></div>
+                            </div>
+                            <div class="flex flex_column message-box">
+                              <span class="name font12">我</span>
+                              <div class="cardcontain right" style="text-align: right">
+                                <div class="message-container right">
+                                  <div class="bubble_arrow absolute right"></div>
+                                  <div class="bubble_cont basi right">
+                                    <div style="display: none"></div>
+                                    <div class="card1">
+                                      <p class="puretext wordbreak">
+                                        我先测成员和访客两种角色，再把结果放到评审文档里。
+                                      </p>
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </li>
+                      <li>
+                        <div>
+                          <div class="message-item flex relative other">
+                            <div class="avator-box hvhd">
+                              <div
+                                style="
+                                  width: 100%;
+                                  height: 100%;
+                                  border-radius: 50%;
+                                  background: #f0946b;
+                                "
+                              ></div>
+                            </div>
+                            <div class="flex flex_column message-box">
+                              <span class="name font12">林清</span>
+                              <div class="cardcontain left" style="text-align: left">
+                                <div class="message-container left">
+                                  <div class="bubble_arrow absolute left"></div>
+                                  <div class="bubble_cont basi left">
+                                    <div style="display: none"></div>
+                                    <div class="card1">
+                                      <p class="puretext wordbreak">没问题，明天上午一起看一下反馈。</p>
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </li>
+                      <li>
+                        <div>
+                          <p class="time tc font12">16:35</p>
+                          <div class="message-item flex relative me">
+                            <div class="avator-box hvhd">
+                              <div
+                                style="
+                                  width: 100%;
+                                  height: 100%;
+                                  border-radius: 50%;
+                                  background: #f0946b;
+                                "
+                              ></div>
+                            </div>
+                            <div class="flex flex_column message-box">
+                              <span class="name font12">我</span>
+                              <div class="cardcontain right" style="text-align: right">
+                                <div class="message-container right">
+                                  <div class="bubble_arrow absolute right"></div>
+                                  <div class="bubble_cont basi right">
+                                    <div style="display: none"></div>
+                                    <div class="card1">
+                                      <p class="puretext wordbreak">我来更新任务的负责人。</p>
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="text">
+                <div class="sendbox_bar flex">
+                  <i class="icon icon-msg bq"></i><i class="icon icon-msg tp" id="btn_send_image"></i
+                  ><i class="icon icon-msg fj" id="btn_send_file"></i>
+                </div>
+                <div class="sendbox_cont flex flex-1">
+                  <div class="atwho-wrap">
+                    <textarea id="webchat-textarea" class="editor textarea-content"></textarea>
+                  </div>
+                </div>
+                <p class="sendbox_prompt">Enter 发送，Ctrl + Enter 换行</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

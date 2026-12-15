@@ -1,0 +1,13 @@
+{
+  "name": "weibo-flowdesk",
+  "version": "1.0.1",
+  "private": true,
+  "license": "MIT",
+  "description": "Chrome extension for Weibo web chat with unread counts, privacy blur and a local task planner.",
+  "scripts": {
+    "test": "node tests/workspace.cjs && node tests/unread.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}
