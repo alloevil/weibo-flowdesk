@@ -34,7 +34,7 @@ const { run, clickToolbar } = require('./browser.cjs'),
       throw Error('planner missing');
     };
     assert(planner);
-    assert.equal(await p.title(), '(2) 项目协作 · Flowdesk');
+    assert.equal(await p.title(), '(2) 项目协作 · 讨论记录');
     assert.equal(await attr(), 'compact soften plan');
     assert.equal(await prop('.sessionlist .lastmsg', 'display'), 'none');
     assert.equal(await prop('.message-item.me', 'flexDirection'), 'row');
@@ -45,6 +45,16 @@ const { run, clickToolbar } = require('./browser.cjs'),
     await popup.goto(planner.url().replace('planner.html', 'popup.html'));
     popup.setDefaultTimeout(10000);
     await popup.waitForSelector('#enabled:checked');
+    const manifest = await popup.evaluate(() => chrome.runtime.getManifest());
+    assert.equal(manifest.short_name, '微博私信工作台');
+    assert.equal(manifest.name, '微博私信工作台 · 办公模式与未读提醒');
+    assert.equal(manifest.version, require('../package.json').version);
+    assert.equal(await popup.title(), manifest.action.default_title);
+    assert((await popup.locator('header').textContent()).includes(manifest.short_name));
+    assert((await popup.locator('a').textContent()).includes('打开微博私信'));
+    assert.equal(await popup.evaluate(() => document.body.scrollWidth <= document.body.clientWidth), true);
+    assert.equal(await p.title(), '(2) 项目协作 · 讨论记录');
+    ok('Extension settings identify Weibo while the page keeps a work title');
     await p.bringToFront();
     const toggle = async (k) => {
       await popup.click('#' + k);
@@ -105,7 +115,7 @@ const { run, clickToolbar } = require('./browser.cjs'),
     await p.evaluate(() => {
       document.title = '4条未读-微博聊天网页版';
     });
-    await p.waitForFunction(() => document.title === '(4) 项目协作 · Flowdesk');
+    await p.waitForFunction(() => document.title === '(4) 项目协作 · 讨论记录');
     await clickToolbar(p, /切换讨论列表/);
     await waitFlag('fold');
     assert.equal((await p.locator('.right-container').boundingBox()).x, 0);

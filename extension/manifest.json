@@ -1,12 +1,13 @@
 {
   "manifest_version": 3,
-  "name": "Flowdesk · 协作工作台",
-  "version": "1.0.1",
-  "description": "为微博网页版聊天提供项目讨论布局、可折叠的工作日历与本地待办。保留原网页的会话和输入操作。",
+  "name": "微博私信工作台 · 办公模式与未读提醒",
+  "short_name": "微博私信工作台",
+  "version": "1.0.2",
+  "description": "将微博网页版私信改成项目协作界面，在标签页查看未读数，按需遮挡消息和图片，并在本地日历记录待办。",
   "permissions": ["storage"],
   "icons": {"16":"icons/16.png","32":"icons/32.png","48":"icons/48.png","128":"icons/128.png"},
   "action": {
-    "default_title": "Flowdesk · 外观设置",
+    "default_title": "微博私信工作台 · 外观设置",
     "default_popup": "popup.html",
     "default_icon": {"16":"icons/16.png","32":"icons/32.png","48":"icons/48.png"}
   },

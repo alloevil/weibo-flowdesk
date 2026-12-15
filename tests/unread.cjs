@@ -4,7 +4,7 @@ const assert = require('node:assert/strict');
   const { page: p, context, planner, errors } = await run();
   try {
     p.setDefaultTimeout(10000);
-    const title = '项目协作 · Flowdesk';
+    const title = '项目协作 · 讨论记录';
     const cdp = await context.newCDPSession(p);
     let steps = 0;
     const verify = async (value, note) => {

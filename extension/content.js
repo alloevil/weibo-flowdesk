@@ -1,6 +1,6 @@
 (() => {
   'use strict';
-  const title = '项目协作 · Flowdesk';
+  const title = '项目协作 · 讨论记录';
   const favicon = 'data:image/svg+xml,' + encodeURIComponent(FD_LOGO);
   const narrow = matchMedia('(max-width: 1099px)');
   const small = matchMedia('(max-width: 700px)');
@@ -141,7 +141,7 @@
         header{position:absolute;inset:0 0 auto;height:var(--fd-bar);padding:0 20px;display:flex;
           align-items:center;gap:14px;background:#fff;border-bottom:1px solid #e3e7ef;pointer-events:auto}
         .brand,.crumb,.actions,button{display:flex;align-items:center}
-        .brand{gap:9px;letter-spacing:-.65px;font-size:19px;font-weight:700;color:#18233a}
+        .brand{gap:9px;letter-spacing:0;white-space:nowrap;font-size:18px;font-weight:700;color:#18233a}
         svg{width:17px;height:17px;flex:none}
         .brand svg{height:27px;width:27px}
         .rule{width:1px;height:20px;background:#e0e4eb;margin:0 3px}
@@ -171,8 +171,8 @@
         @media(max-width:540px){.actions span{display:none}.actions button{padding:0 7px}}
         @media(max-width:390px){.brand{font-size:0;gap:0}#unread{padding:0 6px}}
       </style>
-      <header aria-label="Flowdesk 工作台">
-        <div class="brand">${FD_LOGO}Flowdesk</div><span class="rule"></span>
+      <header aria-label="协作工作台">
+        <div class="brand">${FD_LOGO}协作工作台</div><span class="rule"></span>
         <button id="sessions" aria-label="切换讨论列表" title="切换讨论列表">${svg('pane')}</button>
         <div class="crumb">项目空间 ${svg('chevron')} <b>协作记录</b></div>
         <button id="unread" aria-live="polite" aria-atomic="true" disabled>未读 <b>0</b></button>

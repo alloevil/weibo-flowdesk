@@ -1,9 +1,9 @@
 {
-  "name": "weibo-flowdesk",
-  "version": "1.0.1",
+  "name": "weibo-chat-office-mode",
+  "version": "1.0.2",
   "private": true,
   "license": "MIT",
-  "description": "Chrome extension for Weibo web chat with unread counts, privacy blur and a local task planner.",
+  "description": "Weibo Chat Office Mode turns Weibo direct messages into a project workspace with unread counts, privacy blur and local tasks.",
   "scripts": {
     "test": "node tests/workspace.cjs && node tests/unread.cjs"
   },

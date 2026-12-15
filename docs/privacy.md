@@ -2,7 +2,7 @@
 
 [中文首页](../README.md) · [English](../README.en.md) · [Manifest](../extension/manifest.json)
 
-Flowdesk 1.0.1 在当前浏览器里处理网页界面和未读数。它没有自己的服务器，不请求 Cookie、浏览历史或所有站点的访问权限。
+微博私信工作台 1.0.2 在当前浏览器里处理网页界面和未读数。它没有自己的服务器，不请求 Cookie、浏览历史或所有站点的访问权限。
 
 | 范围 | 用途 | 可核查的代码 |
 | --- | --- | --- |
@@ -17,7 +17,7 @@ Flowdesk 1.0.1 在当前浏览器里处理网页界面和未读数。它没有�
 
 ## English summary
 
-Flowdesk runs on the Weibo chat path. It reads the rendered interface and numeric unread indicators. For capped or muted badges, a page-context script can return counts from the loaded conversation list. The extension does not persist those counts or archive messages.
+Weibo Chat Office Mode runs on the Weibo chat path. It reads the rendered interface and numeric unread indicators. For capped or muted badges, a page-context script can return counts from the loaded conversation list. The extension does not persist those counts or archive messages.
 
 The `storage` permission saves preferences and manual tasks in the current Chrome profile, shared across Weibo accounts using that profile. Only the planner document is exposed for embedding on the Weibo API origin. You can delete individual tasks. Save important tasks before uninstalling.
 

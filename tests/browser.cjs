@@ -38,7 +38,7 @@ async function run() {
         timeout: 10000,
       }));
     await planner.waitForSelector('#days [aria-current=date]');
-    assert.equal(await page.title(), '(2) 项目协作 · Flowdesk');
+    assert.equal(await page.title(), '(2) 项目协作 · 讨论记录');
     return { page, planner, context, errors };
   } catch (error) {
     await context.close();
