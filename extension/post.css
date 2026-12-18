@@ -1,0 +1,188 @@
+/* Every rule is scoped to an active post. Do not restyle the timeline or sign-in pages. */
+html[data-wdo-loading], html[data-wdo], html[data-wdo] body {
+  background: #f4f6fa !important;
+}
+html[data-wdo-loading] body { visibility: hidden !important; }
+html[data-wdo] {
+  color-scheme: light;
+  scroll-padding-top: 76px;
+  --wdo-ink: #24324a;
+  --wdo-blue: #354fbc;
+  --wdo-line: #e6eaf1;
+  --wdo-font: "Segoe UI", "Microsoft YaHei UI", "PingFang SC", sans-serif;
+}
+html[data-wdo] body {
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 88px 0 52px !important;
+  height: auto !important;
+  box-sizing: border-box !important;
+}
+html[data-wdo] [data-wdo-path] {
+  display: block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  width: auto !important;
+  height: auto !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  max-width: none !important;
+  background: transparent !important;
+}
+html[data-wdo] [data-wdo-path] > :not([data-wdo-path],[data-wdo-sheet],[role=dialog],[aria-modal=true],.wbpro-layer):not(:has([role=dialog],[aria-modal=true])),
+html[data-wdo] [data-wdo-article] > :not(.wbpro-feed-content,#wdo-attachments,#wdo-discuss):not(:has(.wbpro-feed-content)),
+html[data-wdo] [data-wdo-article] header,
+html[data-wdo] [data-wdo-sheet] > .woo-divider-main,
+html[data-wdo] [data-wdo-sheet] .woo-avatar-main,
+html[data-wdo] [data-wdo-sheet] .woo-icon-vipimg,
+html[data-wdo] [data-wdo-sheet] .woo-icon-wrap,
+html[data-wdo] [data-wdo-sheet] .wbpro-list .woo-icon-main,
+html[data-wdo] [data-wdo-sheet] .wbpro-list .woo-font--like,
+html[data-wdo] [data-wdo-sheet] .wbpro-list .woo-font--liked,
+html[data-wdo]:not([data-wdo~="discussion"]) [data-wdo-sheet] > [data-wdo-article] ~ div,
+html[data-wdo]:not([data-wdo~="expanded"]) [data-wdo-asset] {
+  display: none !important;
+}
+html[data-wdo] [data-wdo-sheet] {
+  --w-brand: #3654de;
+  --w-main: #24324a;
+  --w-sub: #697b96;
+  --w-panel: #fff;
+  --w-retweet: #f6f8fc;
+  --w-link: #354fbc;
+  box-sizing: border-box !important;
+  width: min(820px, 100% - 32px) !important;
+  min-width: 0 !important;
+  min-height: calc(100vh - 140px) !important;
+  margin: 0 auto !important;
+  padding: 46px 60px 64px !important;
+  border: 1px solid #e1e6ef !important;
+  border-radius: 9px !important;
+  box-shadow: 0 4px 16px #1e355908 !important;
+  background: #fff !important;
+  color: var(--wdo-ink) !important;
+  font: 15px/1.8 var(--wdo-font) !important;
+}
+html[data-wdo] [data-wdo-sheet] > [data-wdo-article],
+html[data-wdo] [data-wdo-article] > :has(.wbpro-feed-content),
+html[data-wdo] [data-wdo-article] .wbpro-feed-content {
+  margin: 0 !important;
+  padding: 0 !important;
+  width: auto !important;
+  min-width: 0 !important;
+  border: none !important;
+  background: transparent !important;
+  overflow: visible !important;
+}
+html[data-wdo] [data-wdo-article]::before {
+  content: "项目资料";
+  display: block;
+  font: 650 28px/1.45 var(--wdo-font);
+  letter-spacing: .04em;
+  color: #192844;
+  border-bottom: 1px solid var(--wdo-line);
+  padding-bottom: 22px;
+  margin-bottom: 24px;
+}
+html[data-wdo] [data-wdo-article] :is(.wbpro-feed-ogText,[class*="_wbtext_"],[class*="detail_wbtext"]) {
+  font: 16px/2 var(--wdo-font) !important;
+  color: var(--wdo-ink) !important;
+  overflow-wrap: anywhere !important;
+  letter-spacing: .01em !important;
+}
+html[data-wdo] [data-wdo-article] .wbpro-feed-content a,
+html[data-wdo] [data-wdo-sheet] .wbpro-list a {
+  color: var(--wdo-blue) !important;
+  text-decoration: none !important;
+}
+html[data-wdo] [data-wdo-sheet] a:hover { text-decoration: underline !important; }
+html[data-wdo] [data-wdo-asset], html[data-wdo] [data-wdo-sheet] :is(video,img) { max-width: 100% !important; }
+html[data-wdo] :is(#wdo-attachments,#wdo-discuss) {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  height: 48px;
+  border: 1px solid #dce3f1;
+  background: #f7f9fd;
+  color: #425a88;
+  font: 500 13px/1 var(--wdo-font);
+  border-radius: 7px;
+  cursor: pointer;
+  padding: 0 16px;
+  margin: 24px 0 0;
+}
+html[data-wdo] :is(#wdo-attachments,#wdo-discuss)::before {
+  content: "";
+  width: 6px;
+  height: 14px;
+  border: 1.7px solid currentColor;
+  border-radius: 8px;
+  transform: rotate(38deg);
+  margin-right: 2px;
+}
+html[data-wdo] :is(#wdo-attachments,#wdo-discuss)::after {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  transform: rotate(45deg);
+  margin-left: auto;
+}
+html[data-wdo] :is(#wdo-attachments,#wdo-discuss)[aria-expanded=true]::after { transform: rotate(225deg); }
+html[data-wdo] :is(#wdo-attachments,#wdo-discuss):hover { background: #edf2ff; }
+html[data-wdo] #wdo-discuss { margin-top: 12px; background: #fff; }
+html[data-wdo] #wdo-discuss::before {
+  width: 13px;
+  height: 10px;
+  border-radius: 3px;
+  transform: none;
+}
+html[data-wdo] [data-wdo-sheet] > [data-wdo-article] ~ div:not(.woo-divider-main) {
+  margin-top: 34px !important;
+  border-top: 1px solid var(--wdo-line);
+  padding: 26px 0 0 !important;
+  scroll-margin-top: 12px;
+}
+html[data-wdo] [data-wdo-sheet] > [data-wdo-article] ~ div:not(.woo-divider-main)::before {
+  content: "讨论记录";
+  display: block;
+  font: 600 18px/1.5 var(--wdo-font);
+  color: #1f304f;
+  margin-bottom: 16px;
+}
+html[data-wdo] [data-wdo-sheet] .wbpro-list {
+  color: var(--wdo-ink) !important;
+  font: 14px/1.8 var(--wdo-font) !important;
+}
+html[data-wdo] [data-wdo-sheet] .wbpro-list .item1 {
+  padding: 14px 0 !important;
+  border-bottom: 1px solid var(--wdo-line);
+}
+html[data-wdo] [data-wdo-sheet] .wbpro-form {
+  background: #f8faff !important;
+  border: 1px solid #dbe2ed !important;
+  border-radius: 6px !important;
+}
+html[data-wdo] [data-wdo-sheet] :is(.wbpro-form textarea,.wbpro-form [contenteditable]) {
+  color: var(--wdo-ink) !important;
+  font-family: var(--wdo-font) !important;
+}
+html[data-wdo] [data-wdo-sheet] .woo-button-primary {
+  border-radius: 5px !important;
+  background: #3956ce !important;
+  color: white !important;
+}
+html[data-wdo~="cover"] [data-wdo-article] .wbpro-feed-content:not(:hover),
+html[data-wdo~="cover"] [data-wdo-sheet] .wbpro-list :is(.item1,.item2):not(:hover),
+html[data-wdo~="cover"] [data-wdo-sheet] .wbpro-form:not(:hover,:focus-within),
+html[data-wdo~="cover"] [data-wdo-sheet] [data-wdo-asset]:not(:hover) {
+  filter: blur(7px) !important;
+}
+@media (max-width: 780px) {
+  html[data-wdo] body { padding: 70px 0 16px !important; }
+  html[data-wdo] [data-wdo-sheet] { width: calc(100% - 20px) !important; padding: 26px 20px 38px !important; }
+  html[data-wdo] [data-wdo-article]::before { font-size: 23px; padding-bottom: 16px; margin-bottom: 18px; }
+  html[data-wdo] [data-wdo-article] :is(.wbpro-feed-ogText,[class*="_wbtext_"]) { font-size: 15px !important; }
+}

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>测试正文 - 微博</title>
+  <link rel="icon" href="data:,">
+  <style>
+    body { min-width: 1200px; background: #eee; }
+    ._content_mock { display: flex; width: 1122px; margin: auto; }
+    ._detail_mock { width: 640px; }
+    .wbpro-feed-content { padding-left: 62px; }
+    ._videoBox_mock { width: 480px; height: 200px; background: #ffd487; }
+    .wbpro-form { padding: 10px; }
+    textarea { box-sizing: border-box; width: 100%; background: transparent; border: none; }
+  </style>
+</head>
+<body>
+<div id="app">
+  <div id="navigation">微博导航</div>
+  <div class="_content_mock">
+    <aside id="trends">热搜榜</aside>
+    <main>
+      <div class="_full_mock">
+        <div id="heading">微博正文</div>
+        <div class="woo-panel-main _detail_mock">
+          <article class="woo-panel-main">
+            <div id="badge">动态</div>
+            <div class="_body_mock">
+              <header><span class="woo-avatar-main">头像</span>作者</header>
+              <div class="wbpro-feed-content">
+                <div class="wbpro-feed-ogText">
+                  <div class="_wbtext_mock">本周的设计评审聚焦搜索体验。参与试用的同事提到，查找一份文档时，通常只记得标题中的几个字，很少记得它在哪个文件夹里。<br><br>第一轮修改保留搜索框下方的最近访问记录。输入关键词后，结果按文档、项目和成员分组。每条结果显示所属项目和上次修改时间，方便区分同名文件。<br><br>周四前完成键盘操作和窄屏布局的验证。请在<a href="#check">检查清单</a>中补充复现步骤，统一用例后再评审。<img alt="图标" src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" width="16" height="16"></div>
+                </div>
+                <div class="_row_mock"><div class="_videoBox_mock"><video></video></div></div>
+              </div>
+            </div>
+            <footer>转发 · 评论 · 赞</footer>
+          </article>
+          <div class="woo-divider-main"></div>
+          <div id="comments">
+            <div class="wbpro-form"><textarea aria-label="评论草稿" placeholder="添加讨论"></textarea></div>
+            <div class="wbpro-list">
+              <div class="item1"><a>设计组</a>　检查清单已更新。</div>
+              <div class="item1"><a>开发组</a>　已确认，周四前提交下一版。</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <aside id="recommend">推荐内容</aside>
+    </main>
+  </div>
+</div>
+</body>
+</html>

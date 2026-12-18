@@ -19,6 +19,10 @@ async function run() {
     await context.route('**/*', (route) => {
       const u = new URL(route.request().url());
       if (u.protocol === 'chrome-extension:') return route.continue();
+      if (['https://weibo.com', 'https://www.weibo.com'].includes(u.origin) &&
+          route.request().resourceType() === 'document') {
+        return route.fulfill({ path: path.join(__dirname, 'post.html') });
+      }
       if (u.origin === 'https://api.weibo.com') {
         if (u.pathname === '/chat/' || u.pathname === '/other/')
           return route.fulfill({ path: path.join(__dirname, 'fixture.html') });

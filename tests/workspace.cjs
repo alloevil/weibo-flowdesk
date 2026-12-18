@@ -46,8 +46,8 @@ const { run, clickToolbar } = require('./browser.cjs'),
     popup.setDefaultTimeout(10000);
     await popup.waitForSelector('#enabled:checked');
     const manifest = await popup.evaluate(() => chrome.runtime.getManifest());
-    assert.equal(manifest.short_name, '微博私信工作台');
-    assert.equal(manifest.name, '微博私信工作台 · 办公模式与未读提醒');
+    assert.equal(manifest.short_name, '微博办公模式');
+    assert.equal(manifest.name, '微博办公模式 · 私信工作台与正文阅读');
     assert.equal(manifest.version, require('../package.json').version);
     assert.equal(await popup.title(), manifest.action.default_title);
     assert((await popup.locator('header').textContent()).includes(manifest.short_name));

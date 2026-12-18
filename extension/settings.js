@@ -1,5 +1,6 @@
 const FD_DEFAULTS = Object.freeze({
   enabled: true,
+  posts: true,
   compact: true,
   cover: false,
   soften: true,

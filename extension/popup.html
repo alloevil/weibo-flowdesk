@@ -2,24 +2,25 @@
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8">
-  <title>微博私信工作台 · 外观设置</title>
+  <title>微博办公模式 · 外观设置</title>
   <link rel="stylesheet" href="popup.css">
 </head>
 <body>
-  <header><img src="icons/48.png" width="27" height="27" alt="">微博私信工作台 <span>外观设置</span></header>
+  <header><img src="icons/48.png" width="27" height="27" alt="">微博办公模式 <span>外观设置</span></header>
   <main>
     <label class="power"><span>启用工作台<small>关闭即可恢复网页原貌</small></span><input id="enabled" type="checkbox" role="switch"></label>
     <fieldset id="more">
+      <label><span>正文文档模式<small>单条微博显示为文档，默认收起附件</small></span><input id="posts" type="checkbox" role="switch"></label>
       <label><span>精简讨论列表<small>收起左侧的消息摘要</small></span><input id="compact" type="checkbox" role="switch"></label>
-      <label><span>显示原头像<small>关闭时使用文档和成员图标</small></span><input id="portraits" type="checkbox" role="switch"></label>
-      <label><span>模糊图片<small>鼠标移到缩略图上时查看</small></span><input id="soften" type="checkbox" role="switch"></label>
+      <label><span>显示私信头像<small>关闭时使用文档和成员图标</small></span><input id="portraits" type="checkbox" role="switch"></label>
+      <label><span>模糊私信图片<small>鼠标移到缩略图上时查看</small></span><input id="soften" type="checkbox" role="switch"></label>
       <label><span>遮挡内容<small>移入单条记录可查看内容</small></span><input id="cover" type="checkbox" role="switch"></label>
-      <label><span>工作日程<small>宽屏默认展开日历与本机待办</small></span><input id="planner" type="checkbox" role="switch"></label>
+      <label><span>工作日程<small>私信宽屏下显示日历与本机待办</small></span><input id="planner" type="checkbox" role="switch"></label>
     </fieldset>
     <div id="status" role="status"></div>
     <a href="https://api.weibo.com/chat/#/chat" target="_blank" rel="noopener noreferrer">打开微博私信 <span>↗</span></a>
   </main>
-  <footer>仅适用于微博网页版聊天。遮挡只影响页面显示，不会隐藏网址或系统通知。</footer>
+  <footer>适用于微博网页版私信和单条正文。遮挡只影响页面显示，不会隐藏网址或系统通知。</footer>
   <script src="settings.js"></script>
   <script src="popup.js"></script>
 </body>

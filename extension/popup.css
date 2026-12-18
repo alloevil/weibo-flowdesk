@@ -6,7 +6,7 @@ header span{margin-left:auto;color:#728099;font-size:12px;font-weight:400;letter
 main{padding:5px 19px 12px}
 fieldset{border:0;margin:0;padding:0;min-width:0}
 fieldset:disabled{opacity:.5}
-label{display:flex;justify-content:space-between;align-items:center;padding:9px 0;cursor:pointer;font-weight:500}
+label{display:flex;justify-content:space-between;align-items:center;padding:7px 0;cursor:pointer;font-weight:500}
 .power{font-size:14px;font-weight:600;border-bottom:1px solid #edf0f5;margin-bottom:4px;padding:10px 0 13px}
 small{display:block;font-size:11px;color:#748298;margin-top:2px;font-weight:400}
 input{appearance:none;border:0;width:32px;height:18px;border-radius:20px;background:#c7d0de;cursor:pointer;margin:0}

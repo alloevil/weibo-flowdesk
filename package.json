@@ -1,11 +1,11 @@
 {
   "name": "weibo-chat-office-mode",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "private": true,
   "license": "MIT",
-  "description": "Weibo Chat Office Mode turns Weibo direct messages into a project workspace with unread counts, privacy blur and local tasks.",
+  "description": "Weibo Office Mode for Chrome displays Weibo posts as documents and direct messages as a project workspace with unread counts and local tasks.",
   "scripts": {
-    "test": "node tests/workspace.cjs && node tests/unread.cjs"
+    "test": "node tests/workspace.cjs && node tests/unread.cjs && node tests/posts.cjs"
   },
   "devDependencies": {
     "playwright": "1.62.1"

@@ -1,13 +1,13 @@
 {
   "manifest_version": 3,
-  "name": "微博私信工作台 · 办公模式与未读提醒",
-  "short_name": "微博私信工作台",
-  "version": "1.0.2",
-  "description": "将微博网页版私信改成项目协作界面，在标签页查看未读数，按需遮挡消息和图片，并在本地日历记录待办。",
+  "name": "微博办公模式 · 私信工作台与正文阅读",
+  "short_name": "微博办公模式",
+  "version": "1.1.0",
+  "description": "将微博网页版私信改成项目工作台，显示未读数和本地待办。单条微博以知识库文档呈现，可收起图片、视频并遮挡内容。",
   "permissions": ["storage"],
   "icons": {"16":"icons/16.png","32":"icons/32.png","48":"icons/48.png","128":"icons/128.png"},
   "action": {
-    "default_title": "微博私信工作台 · 外观设置",
+    "default_title": "微博办公模式 · 外观设置",
     "default_popup": "popup.html",
     "default_icon": {"16":"icons/16.png","32":"icons/32.png","48":"icons/48.png"}
   },
@@ -20,6 +20,11 @@
     "matches": ["https://api.weibo.com/chat/*", "https://api.weibo.com/chat"],
     "js": ["counts.js"],
     "world": "MAIN",
+    "run_at": "document_start"
+  }, {
+    "matches": ["https://weibo.com/*", "https://www.weibo.com/*"],
+    "css": ["post.css"],
+    "js": ["settings.js", "post.js"],
     "run_at": "document_start"
   }],
   "web_accessible_resources": [{
